@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            body {
+               background-color: yellowgreen ;
+               font-family: Arial, Helvetica, sans-serif;
+               font-size: 40px;
+            }
+            h1 {
+                color: blanchedalmond;
+                           }
+            a {
+                color:bisque;
+            }
+            a:hover {
+                color:palevioletred;
+            }
+            
+            
+            
+            /*child selector*/
+            ul>li{
+            font-weight:bold ;
+            }
+            /*sibling selector*/
+            h1+p{
+                background-color:orangered;
+                padding:100px;
+                border-radius: 55px;
+                color:red;
+
+            }
+           /* :hover Pseudo classes*/
+           ul li:hover{
+            color: aqua;
+           }
+           /* nth-child(n) Pseudo-class*/
+           ul li:nth-child(3) {
+            background-color: olive;
+           }
+           ul li::before{
+            content:"🚀"
+            
+           }
+          a::after{
+            content:"🌌"
+          }
+          p::first-letter{
+            font-size: 200%;
+            color:indianred;
+          }
+        
+
+
+            
+
+            
+
+
+
+        </style>
+    </head>
+    <body>
+        <h1>WELCOME TO THE SPACE EXPLORER CLUB</h1>
+        <UL>
+            <LI> MARS MISSION</LI>
+            <LI>MARS ROVER</LI>
+            <LI>INTERNATIONAL SPACE STATION</LI>
+            <LI>TELESCOPES AND STARS</LI>
+            <lI>BLACK HOLES MYSTERY</lI>
+        </UL>
+        <P>SPACE EXPLORATION HAS BEEEN ALWAYS 
+            CAPTIVATED HUMAN IMAGINATION</P>
+            <P>FROM THE MOON TO THE THE GALAXIES,
+                WE CONTINUE TO EXPLORE THE VASTNESS OF SPACE
+           </P>
+           <a href="#">JOIN OUR MISSION</a>
+           <a href="#">LATEST SPACE NEWS</a>
+           <a href="#">GALLERY OF THE UNIVERSE</a>
+
+
+
+
+
+    </body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</html>
